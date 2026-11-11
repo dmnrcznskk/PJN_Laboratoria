@@ -1,2 +1,4 @@
 venv/
 .venv/
+lab_06/fine_tuning/
+lab_06/lora-distilgpt2-quotes
