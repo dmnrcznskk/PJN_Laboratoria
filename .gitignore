@@ -2,3 +2,6 @@ venv/
 .venv/
 lab_06/fine_tuning/
 lab_06/lora-distilgpt2-quotes
+lab_08/llama.cpp/
+lab_08/Llama3.2/
+lab_08/Llama3.2-Q8.gguf
